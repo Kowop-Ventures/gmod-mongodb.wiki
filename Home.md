@@ -11,10 +11,7 @@ Supported platforms:
 
 # Installation
 
-Copy the appropiate binary to `garrysmod\lua\bin`
-
-Fow Windows:
-Copy `gmsv_mongodb_win64.dll` into `garrysmod\lua\bin`
+Download the appropiate binary from [Releases](https://github.com/chriswoodle/gmod-mongodb/releases) into your `garrysmod\lua\bin` directory.
 
 # Usage
 ```lua
